@@ -3,7 +3,7 @@
 
 **Nama:** Ufi Laily
 **NPM:** 1052600050  
-**Mata kuliah:Implementasi AI – Pertemuan 11** Implementasi AI – Pertemuan 11
+**Mata kuliah:** Implementasi AI – Pertemuan 11
 
 ---
 
@@ -46,7 +46,7 @@ Pemanfaatan model *pretrained* seperti IndoBERT memangkas kebutuhan data latih b
 
 **Notebook yang dicoba:** Notebook contoh *fine-tuning* klasifikasi urutan (*Sequence Classification*) IndoBERT dari folder `examples` pada repositori [IndoNLP/indonlu](https://github.com/IndoNLP/indonlu) di Google Colab.
 
-*(Tempelkan screenshot hasil eksekusi atau pesan error dari Google Colab Anda di bawah baris ini)*
+
 
 ## 9. Sumber
 1. Wilie, B., dkk. (2020). IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding. *Proceedings of AACL-IJCNLP 2020*, 843–857. https://doi.org

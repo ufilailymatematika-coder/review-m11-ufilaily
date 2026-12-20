@@ -26,7 +26,7 @@ Paper ini mengusulkan **IndoBERT**, yaitu model *Deep Learning* berbasis arsitek
 
 ## 4. Alur Proses
 1. **Data:** Menggunakan dataset *Smartphone Sentiment Analysis* (SmSA) dari kumpulan 12 tugas IndoNLU yang berisi ribuan ulasan dan komentar berbahasa Indonesia yang sudah dibagi menjadi data latih (*train*), validasi (*valid*), dan uji (*test*).
-2. **Pra-pemrosesan:** gTeks mentah dipecah menjadi token sub-kata (*subword tokenization*) menggunakan *tokenizer* khusus IndoBERT dan diubah menjadi urutan ID numerik beserta *attention mask*.
+2. **Pra-pemrosesan:** Teks mentah dipecah menjadi token sub-kata (*subword tokenization*) menggunakan *tokenizer* khusus IndoBERT dan diubah menjadi urutan ID numerik beserta *attention mask*.
 3. **Pemodelan:**  Bobot model *pretrained* `indobert-base` dimuat, lalu ditambahkan lapisan klasifikasi di bagian akhir dan dilatih ulang (*fine-tuning*) pada data latih sentimen.
 4. **Evaluasi:** Performa model diukur pada data validasi dan uji menggunakan metrik **F1-Score** dan **Akurasi**, di mana arsitektur IndoBERT mengungguli model pembanding seperti FastText maupun BiLSTM.
 
@@ -46,6 +46,7 @@ Pemanfaatan model *pretrained* seperti IndoBERT memangkas kebutuhan data latih b
 
 **Notebook yang dicoba:** Notebook contoh *fine-tuning* klasifikasi urutan (*Sequence Classification*) IndoBERT dari folder `examples` pada repositori [IndoNLP/indonlu](https://github.com/IndoNLP/indonlu) di Google Colab.
 
+<img width="952" height="470" alt="image" src="https://github.com/user-attachments/assets/233363e9-70ee-4192-b398-35928baacc02" />
 
 
 ## 9. Sumber

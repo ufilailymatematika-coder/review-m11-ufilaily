@@ -48,6 +48,8 @@ Pemanfaatan model *pretrained* seperti IndoBERT memangkas kebutuhan data latih b
 
 <img width="952" height="470" alt="image" src="https://github.com/user-attachments/assets/233363e9-70ee-4192-b398-35928baacc02" />
 
+<img width="958" height="418" alt="image" src="https://github.com/user-attachments/assets/bc825d64-c7d7-4918-9315-900accec10e6" />
+
 
 ## 9. Sumber
 1. Wilie, B., dkk. (2020). IndoNLU: Benchmark and Resources for Evaluating Indonesian Natural Language Understanding. *Proceedings of AACL-IJCNLP 2020*, 843–857. https://doi.org
